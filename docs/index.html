@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — MyPet | RAIDO Development</title>
+  <style>
+    :root {
+      --brand: #4A90D9;
+      --brand-light: #EBF4FF;
+      --text: #1a1a2e;
+      --muted: #5a6a7a;
+      --border: #e0e8f0;
+      --bg: #f7fafd;
+      --white: #ffffff;
+      --radius: 12px;
+      --shadow: 0 2px 16px rgba(74,144,217,0.10);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    /* ── HEADER ── */
+    header {
+      background: linear-gradient(135deg, #1a3a5c 0%, #2d6aa0 100%);
+      color: #fff;
+      padding: 56px 24px 48px;
+      text-align: center;
+    }
+    header .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 20px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      opacity: 0.75;
+    }
+    header .logo svg { width: 18px; height: 18px; fill: currentColor; }
+    header h1 {
+      font-size: clamp(28px, 5vw, 42px);
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 10px;
+    }
+    header .tagline {
+      font-size: 16px;
+      opacity: 0.75;
+      font-weight: 400;
+    }
+    header .badge {
+      display: inline-block;
+      margin-top: 22px;
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.30);
+      border-radius: 50px;
+      padding: 6px 18px;
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    /* ── LANG SWITCHER ── */
+    .lang-bar {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: center;
+      gap: 4px;
+      padding: 10px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+    .lang-btn {
+      padding: 6px 20px;
+      border-radius: 50px;
+      border: 1.5px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .lang-btn.active, .lang-btn:hover {
+      background: var(--brand);
+      border-color: var(--brand);
+      color: #fff;
+    }
+
+    /* ── MAIN CONTENT ── */
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 20px 80px;
+    }
+
+    section[id] { scroll-margin-top: 56px; }
+
+    /* ── HIGHLIGHT BOX ── */
+    .highlight {
+      background: var(--brand-light);
+      border: 1.5px solid #b3d4f5;
+      border-radius: var(--radius);
+      padding: 22px 26px;
+      margin-bottom: 36px;
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+    .highlight .icon {
+      font-size: 28px;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+    .highlight strong { color: var(--brand); display: block; margin-bottom: 4px; font-size: 15px; }
+    .highlight p { color: var(--text); font-size: 15px; }
+
+    /* ── SECTION ── */
+    .section {
+      background: var(--white);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 28px 30px;
+      margin-bottom: 20px;
+    }
+    .section h2 {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 14px;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .section h2 .num {
+      background: var(--brand-light);
+      color: var(--brand);
+      font-size: 12px;
+      font-weight: 700;
+      width: 26px; height: 26px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .section p, .section ul, .section li { font-size: 15px; color: #2d3a4a; }
+    .section ul { padding-left: 20px; }
+    .section li { margin-bottom: 6px; }
+    .section p + p { margin-top: 10px; }
+
+    /* ── CHECK LIST ── */
+    .checklist { list-style: none; padding: 0; }
+    .checklist li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 8px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 15px;
+    }
+    .checklist li:last-child { border-bottom: none; }
+    .checklist .check { color: #2ecc71; font-size: 18px; flex-shrink: 0; line-height: 1.4; }
+    .checklist .cross  { color: #e74c3c; font-size: 18px; flex-shrink: 0; line-height: 1.4; }
+
+    /* ── FOOTER ── */
+    footer {
+      text-align: center;
+      padding: 32px 20px;
+      color: var(--muted);
+      font-size: 13px;
+      border-top: 1px solid var(--border);
+    }
+    footer a { color: var(--brand); text-decoration: none; }
+
+    /* ── LANGUAGE SECTIONS ── */
+    .lang-en, .lang-pl { display: none; }
+    .lang-en.visible, .lang-pl.visible { display: block; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg>
+    RAIDO Development
+  </div>
+  <h1>Privacy Policy</h1>
+  <p class="tagline">MyPet — the app that respects your privacy</p>
+  <span class="badge">🔒 No data collected · 100% offline</span>
+</header>
+
+<!-- LANGUAGE BAR -->
+<div class="lang-bar">
+  <button class="lang-btn active" onclick="setLang('en')">🇬🇧 English</button>
+  <button class="lang-btn" onclick="setLang('pl')">🇵🇱 Polski</button>
+</div>
+
+<main>
+
+  <!-- ══════════════════════════════════════════ ENGLISH ══ -->
+  <div class="lang-en visible" id="en">
+
+    <div class="highlight">
+      <span class="icon">🐾</span>
+      <div>
+        <strong>The short version</strong>
+        <p>MyPet does not collect, transmit, or share any personal data. Everything you enter stays on your device. Always.</p>
+      </div>
+    </div>
+
+    <section class="section" id="intro">
+      <h2><span class="num">1</span> Introduction</h2>
+      <p>This Privacy Policy describes how <strong>RAIDO Development</strong> ("we", "us", "our") handles information in connection with the <strong>MyPet</strong> mobile application ("the App").</p>
+      <p>At RAIDO Development, privacy is not an afterthought — it is a founding principle. We believe that the information you enter about your pets and family belongs to you and only you. We have designed MyPet so that no data ever leaves your device.</p>
+      <p>This policy applies to all versions of the MyPet application available on Google Play and any other official distribution channel.</p>
+    </section>
+
+    <section class="section">
+      <h2><span class="num">2</span> What data we collect</h2>
+      <ul class="checklist">
+        <li><span class="cross">✗</span> We do <strong>not</strong> collect personal information (name, email, phone, address).</li>
+        <li><span class="cross">✗</span> We do <strong>not</strong> collect pet data (names, health records, photos).</li>
+        <li><span class="cross">✗</span> We do <strong>not</strong> use analytics, crash-reporting services, or telemetry.</li>
+        <li><span class="cross">✗</span> We do <strong>not</strong> serve advertisements or use ad tracking.</li>
+        <li><span class="cross">✗</span> We do <strong>not</strong> access your contacts, location, microphone, or camera (except when you explicitly choose a photo from your gallery).</li>
+        <li><span class="cross">✗</span> We do <strong>not</strong> transmit any data to external servers.</li>
+        <li><span class="check">✓</span> <em>All data you enter is stored exclusively on your device.</em></li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2><span class="num">3</span> How your data is stored</h2>
+      <p>MyPet stores all information in a local offline database (Isar) on your device. This database is protected by Android's standard application sandboxing — no other app can access it.</p>
+      <p>Your app preferences (language, notification timing) are saved in your device's local secure storage. None of this information ever leaves your device.</p>
+      <p>If you uninstall the App, all locally stored data is permanently deleted from your device by the operating system.</p>
+    </section>
+
+    <section class="section">
+      <h2><span class="num">4</span> Internet access</h2>
+      <p>MyPet does not require an internet connection and does not make network requests. The App may request the <code>INTERNET</code> permission solely to download font resources used for PDF generation (Noto Sans via Google Fonts CDN). No user data is included in or associated with these requests.</p>
+    </section>
+
+    <section class="section">
+      <h2><span class="num">5</span> Third-party services</h2>
+      <p>MyPet does not integrate with any third-party analytics, advertising, or data-processing platforms. No SDKs that collect user data are included in the App.</p>
+      <p>The only external resource accessed is a publicly available font file from Google Fonts CDN for PDF rendering purposes. This request does not include any user-identifiable information.</p>
+    </section>
+
+    <section class="section">
+      <h2><span class="num">6</span> Local notifications</h2>
+      <p>MyPet may send local notifications (vaccination reminders, meal reminders) based on schedules you define. These notifications are processed entirely on your device. No notification data is sent to our servers or to any third party.</p>
+    </section>
+
+    <section class="section">
+      <h2><span class="num">7</span> PDF export</h2>
+      <p>MyPet allows you to generate a PDF summary of your pet's profile. This PDF is created locally on your device and is shared only when you explicitly choose to share it via your device's standard share menu. We do not receive or store the generated file.</p>
+    </section>
+
+    <section class="section">
+      <h2><span class="num">8</span> Children's privacy</h2>
+      <p>MyPet is suitable for general audiences including children. Because we collect no data whatsoever, there are no special concerns regarding children's privacy (COPPA, GDPR-K). Parents can allow children to use the App with full confidence.</p>
+    </section>
+
+    <section class="section">
+      <h2><span class="num">9</span> Your rights</h2>
+      <p>Because we do not collect or process any personal data, there is no data held by us to access, rectify, export, or delete. All data in the App is under your full control on your own device.</p>
+      <p>If you wish to delete all App data, simply uninstall the App or clear the App's data via your device's Settings → Apps → MyPet.</p>
+    </section>
+
+    <section class="section">
+      <h2><span class="num">10</span> Changes to this policy</h2>
+      <p>If we ever change this Privacy Policy (for example, should we add optional cloud backup features in a future version), we will update this document and notify users within the App. The "last updated" date at the bottom of this page will reflect any changes.</p>
+      <p>Our commitment to your privacy will remain unchanged: any future features will be strictly opt-in and transparently described.</p>
+    </section>
+
+    <section class="section">
+      <h2><span class="num">11</span> Contact</h2>
+      <p>If you have any questions about this Privacy Policy, please contact us:</p>
+      <p><strong>RAIDO Development</strong><br>
+      📧 <a href="mailto:przemyslaw.rolnik1985@gmail.com">przemyslaw.rolnik1985@gmail.com</a></p>
+    </section>
+
+    <p style="text-align:center; color: var(--muted); font-size: 13px; margin-top: 32px;">
+      Last updated: June 2026
+    </p>
+
+  </div><!-- /lang-en -->
+
+
+  <!-- ══════════════════════════════════════════ POLISH ══ -->
+  <div class="lang-pl" id="pl">
+
+    <div class="highlight">
+      <span class="icon">🐾</span>
+      <div>
+        <strong>Krótko i na temat</strong>
+        <p>MyPet nie zbiera, nie przesyła ani nie udostępnia żadnych danych osobowych. Wszystko, co wprowadzasz, pozostaje na Twoim urządzeniu. Zawsze.</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <h2><span class="num">1</span> Wprowadzenie</h2>
+      <p>Niniejsza Polityka Prywatności opisuje, w jaki sposób <strong>RAIDO Development</strong> („my", „nas", „nasz") postępuje z informacjami w ramach aplikacji mobilnej <strong>MyPet</strong> („Aplikacja").</p>
+      <p>W RAIDO Development prywatność nie jest dodatkiem — to fundament, na którym budujemy. Wierzymy, że dane, które wprowadzasz o swoich pupilach i rodzinie, należą wyłącznie do Ciebie. Zaprojektowaliśmy MyPet tak, aby żadne dane nigdy nie opuściły Twojego urządzenia.</p>
+      <p>Niniejsza polityka dotyczy wszystkich wersji aplikacji MyPet dostępnych w Google Play i wszelkich innych oficjalnych kanałach dystrybucji.</p>
+    </section>
+
+    <section class="section">
+      <h2><span class="num">2</span> Jakie dane zbieramy</h2>
+      <ul class="checklist">
+        <li><span class="cross">✗</span> <strong>Nie zbieramy</strong> danych osobowych (imię, e-mail, telefon, adres).</li>
+        <li><span class="cross">✗</span> <strong>Nie zbieramy</strong> danych o zwierzętach (imiona, kartoteki zdrowotne, zdjęcia).</li>
+        <li><span class="cross">✗</span> <strong>Nie używamy</strong> analityki, narzędzi do raportowania awarii ani telemetrii.</li>
+        <li><span class="cross">✗</span> <strong>Nie wyświetlamy</strong> reklam ani nie stosujemy śledzenia reklamowego.</li>
+        <li><span class="cross">✗</span> <strong>Nie uzyskujemy dostępu</strong> do kontaktów, lokalizacji, mikrofonu ani aparatu (z wyjątkiem sytuacji, gdy Ty samodzielnie wybierasz zdjęcie z galerii).</li>
+        <li><span class="cross">✗</span> <strong>Nie przesyłamy</strong> żadnych danych na zewnętrzne serwery.</li>
+        <li><span class="check">✓</span> <em>Wszystkie dane są przechowywane wyłącznie na Twoim urządzeniu.</em></li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2><span class="num">3</span> Przechowywanie danych</h2>
+      <p>MyPet przechowuje wszystkie informacje w lokalnej bazie danych offline (Isar) na Twoim urządzeniu. Baza ta jest chroniona przez standardowy mechanizm piaskownicy systemu Android — żadna inna aplikacja nie ma do niej dostępu.</p>
+      <p>Preferencje aplikacji (język, czas powiadomień) są zapisywane w lokalnym bezpiecznym magazynie Twojego urządzenia. Żadna z tych informacji nie opuszcza urządzenia.</p>
+      <p>Po odinstalowaniu Aplikacji wszystkie lokalnie przechowywane dane zostają trwale usunięte przez system operacyjny.</p>
+    </section>
+
+    <section class="section">
+      <h2><span class="num">4</span> Dostęp do Internetu</h2>
+      <p>MyPet nie wymaga połączenia z Internetem i nie wykonuje żądań sieciowych. Aplikacja może żądać uprawnienia <code>INTERNET</code> wyłącznie w celu pobrania zasobów czcionek używanych do generowania plików PDF (Noto Sans przez CDN Google Fonts). Żadne dane użytkownika nie są zawarte w tych żądaniach ani z nimi powiązane.</p>
+    </section>
+
+    <section class="section">
+      <h2><span class="num">5</span> Usługi zewnętrzne</h2>
+      <p>MyPet nie integruje się z żadnymi zewnętrznymi platformami analitycznymi, reklamowymi ani przetwarzającymi dane. W Aplikacji nie znajdują się żadne SDK zbierające dane użytkownika.</p>
+      <p>Jedynym zewnętrznym zasobem, do którego uzyskiwany jest dostęp, jest publicznie dostępny plik czcionki z CDN Google Fonts — wyłącznie na potrzeby renderowania PDF. Żądanie to nie zawiera żadnych danych identyfikujących użytkownika.</p>
+    </section>
+
+    <section class="section">
+      <h2><span class="num">6</span> Powiadomienia lokalne</h2>
+      <p>MyPet może wysyłać powiadomienia lokalne (przypomnienia o szczepieniach, porach posiłków) zgodnie z harmonogramami, które sam definiujesz. Powiadomienia te są przetwarzane wyłącznie na Twoim urządzeniu. Żadne dane dotyczące powiadomień nie są przesyłane na nasze serwery ani do podmiotów trzecich.</p>
+    </section>
+
+    <section class="section">
+      <h2><span class="num">7</span> Eksport PDF</h2>
+      <p>MyPet umożliwia wygenerowanie podsumowania profilu pupila w formacie PDF. Plik ten jest tworzony lokalnie na Twoim urządzeniu i udostępniany wyłącznie wtedy, gdy Ty świadomie zdecydujesz się go udostępnić za pomocą standardowego menu udostępniania systemu. Nie otrzymujemy ani nie przechowujemy wygenerowanego pliku.</p>
+    </section>
+
+    <section class="section">
+      <h2><span class="num">8</span> Prywatność dzieci</h2>
+      <p>MyPet jest odpowiedni dla szerokiej grupy odbiorców, w tym dzieci. Ponieważ nie zbieramy żadnych danych, nie ma szczególnych obaw dotyczących prywatności dzieci (COPPA, RODO dla dzieci). Rodzice mogą z pełnym spokojem pozwolić dzieciom korzystać z Aplikacji.</p>
+    </section>
+
+    <section class="section">
+      <h2><span class="num">9</span> Twoje prawa</h2>
+      <p>Ponieważ nie zbieramy ani nie przetwarzamy żadnych danych osobowych, nie ma danych, do których mógłbyś uzyskać dostęp, które mógłbyś sprostować, wyeksportować lub usunąć po naszej stronie. Wszystkie dane w Aplikacji są pod Twoją pełną kontrolą, na Twoim własnym urządzeniu.</p>
+      <p>Jeśli chcesz usunąć wszystkie dane Aplikacji, wystarczy odinstalować Aplikację lub wyczyścić jej dane poprzez Ustawienia → Aplikacje → MyPet na swoim urządzeniu.</p>
+    </section>
+
+    <section class="section">
+      <h2><span class="num">10</span> Zmiany w polityce</h2>
+      <p>Jeśli kiedykolwiek zmienimy tę Politykę Prywatności (np. w przypadku dodania w przyszłości opcjonalnej funkcji kopii zapasowej w chmurze), zaktualizujemy niniejszy dokument i powiadomimy użytkowników w Aplikacji. Data ostatniej aktualizacji na dole tej strony będzie odzwierciedlała wszelkie zmiany.</p>
+      <p>Nasze zobowiązanie do ochrony Twojej prywatności pozostanie niezmienne: wszelkie przyszłe funkcje będą wyłącznie opcjonalne i transparentnie opisane.</p>
+    </section>
+
+    <section class="section">
+      <h2><span class="num">11</span> Kontakt</h2>
+      <p>Jeśli masz pytania dotyczące niniejszej Polityki Prywatności, skontaktuj się z nami:</p>
+      <p><strong>RAIDO Development</strong><br>
+      📧 <a href="mailto:przemyslaw.rolnik1985@gmail.com">przemyslaw.rolnik1985@gmail.com</a></p>
+    </section>
+
+    <p style="text-align:center; color: var(--muted); font-size: 13px; margin-top: 32px;">
+      Ostatnia aktualizacja: czerwiec 2026
+    </p>
+
+  </div><!-- /lang-pl -->
+
+</main>
+
+<footer>
+  <p>© 2026 RAIDO Development · <a href="mailto:przemyslaw.rolnik1985@gmail.com">przemyslaw.rolnik1985@gmail.com</a></p>
+  <p style="margin-top:6px; opacity:0.7;">MyPet — your pet's digital companion, without compromising your privacy.</p>
+</footer>
+
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('.lang-en, .lang-pl').forEach(el => el.classList.remove('visible'));
+    document.getElementById(lang).classList.add('visible');
+    document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
+    event.target.classList.add('active');
+  }
+</script>
+
+</body>
+</html>
