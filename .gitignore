@@ -46,5 +46,9 @@ app.*.map.json
 
 # Signing — NEVER commit these
 android/key.properties
+android/key.properties.template
 *.jks
 *.keystore
+
+# Local docs with sensitive info
+keyhelp.md

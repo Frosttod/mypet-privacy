@@ -1,3 +1,5 @@
-# flutter_template
+# MyPet
 
-A new Flutter project.
+Privacy policy for **MyPet** by RAIDO Development.
+
+Published at: https://Frosttod.github.io/mypet-privacy/
